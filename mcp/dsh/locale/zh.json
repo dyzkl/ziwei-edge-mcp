@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "紫微斗数端侧 MCP",
+    "description": "向 DeepSeek Harness 原生注入紫微斗数排盘工具：真太阳时、早晚子时、1986–1991 夏令时预警、格局识别、防幻觉解读与端侧 Ollama 隐私模式。",
+    "detail": "docs/DETAIL.md"
+  }
+}

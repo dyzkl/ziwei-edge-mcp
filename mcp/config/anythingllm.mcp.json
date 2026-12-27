@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "ziwei-edge": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\dengy\\ziwei-doushu\\mcp\\ziwei-mcp-server.bundle.cjs"
+      ],
+      "env": {
+        "IS_CLOUD": "false",
+        "OLLAMA_BASE_URL": "http://localhost:11434/v1",
+        "OLLAMA_MODEL": "qwen3.8:27b",
+        "OLLAMA_MODEL_BACKUP": "Bonsai-27B",
+        "DISABLE_PROVIDERS": "deepseek,zhipu-glm-4,ark-huoshan"
+      }
+    }
+  }
+}

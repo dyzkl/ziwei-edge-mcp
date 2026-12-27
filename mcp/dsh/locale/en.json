@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ziwei Edge MCP",
+    "description": "Native DeepSeek Harness tools for Ziwei Doushu charting with true solar time, early/late Zi handling, China 1986-1991 DST warnings, pattern detection and local Ollama privacy mode.",
+    "detail": "docs/DETAIL.md"
+  }
+}
