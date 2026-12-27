@@ -1,7 +1,6 @@
 {
   "name": "@ziwei/edge-mcp-dsh",
   "version": "0.3.0",
-  "private": true,
   "type": "module",
   "engines": { "dsh": "^0.3.0-rc.4" },
   "description": "Native DeepSeek Harness plugin for ziwei-edge-mcp: deterministic Ziwei Doushu charting, true solar time and anti-hallucination interpretation.",
