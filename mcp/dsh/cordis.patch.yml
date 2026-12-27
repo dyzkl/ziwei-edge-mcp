@@ -1,6 +1,6 @@
 - insert:
     - id: ziwei-edge-mcp
-      name: '@ziwei/edge-mcp-dsh'
+      name: '@dyzkl/edge-mcp-dsh'
       config:
         registerSkill: true
         compactOutput: true
