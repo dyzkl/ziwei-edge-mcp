@@ -1,16 +1,18 @@
 {
   "name": "@dyzkl/edge-mcp-dsh",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "type": "module",
   "engines": { "dsh": "^0.3.0-rc.4" },
   "description": "Native DeepSeek Harness plugin for ziwei-edge-mcp: deterministic Ziwei Doushu charting, true solar time and anti-hallucination interpretation.",
   "repository": { "type": "git", "url": "https://github.com/dyzkl/ziwei-edge-mcp.git", "directory": "mcp/dsh" },
+  "license": "MIT",
+  "author": "dyzkl",
   "publishConfig": { "access": "public" },
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
-  "files": ["index.js", "SKILL.md", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "files": ["index.js", "SKILL.md", "LICENSE", "NOTICE.md", "THIRD_PARTY_LICENSES.md", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
   "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
 }
