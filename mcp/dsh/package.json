@@ -1,5 +1,5 @@
 {
-  "name": "@ziwei/edge-mcp-dsh",
+  "name": "@dyzkl/edge-mcp-dsh",
   "version": "0.3.0",
   "type": "module",
   "engines": { "dsh": "^0.3.0-rc.4" },
