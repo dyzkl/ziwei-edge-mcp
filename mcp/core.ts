@@ -31,7 +31,7 @@ const KNOWN_STARS: string[] = [
   '擎羊', '陀罗', '火星', '铃星', '地空', '地劫', '天空', '地网',
 ];
 
-export const SERVER_INFO = { name: 'ziwei-edge-mcp', version: '0.3.0' };
+export const SERVER_INFO = { name: 'ziwei-edge-mcp', version: '0.3.1' };
 export const SUPPORTED_PROTOCOL_VERSIONS = [
   '2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05',
 ] as const;
